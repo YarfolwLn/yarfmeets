@@ -1,0 +1,9 @@
+.env
+vendor/
+runtime/*
+!runtime/.gitkeep
+.vscode/
+.DS_Store
+docs/*
+!docs/faerberg_yarfmeets-4.sql
+config/db.php
